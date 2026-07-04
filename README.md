@@ -12,4 +12,6 @@
 
 - 已初始化为 Git 仓库。
 - Git 用户名和邮箱已配置。
+- 已完成首次提交。
 - 远程仓库待连接。
+- 本仓库已配置专用 SSH 命令，使用 `/Users/wangqinzheng/.ssh/id_ed25519_github_wqz6868988_gitui`。
